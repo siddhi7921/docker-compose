@@ -24,3 +24,8 @@ frontend/.vite/
 # Logs
 *.log
 npm-debug.log*
+.next/
+__pycache__/
+.venv/
+.vercel/
+*.pyc
